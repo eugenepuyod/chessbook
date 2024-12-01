@@ -151,32 +151,7 @@ if(isset($_POST['update'])){
       </div>
     </div>
     <div class="b-example-divider b-example-vr"></div>
-
-
-    <!-- <div class="leftNav">
-          <h1>Chess Book</h1>
-          <ul>
-            <li><a href="index.php?play=1">Home</a></li>
-          </ul>
-          <ul>
-              <li><a href="index.php?play=1">Played</a></li>
-              <li><a href="index.php?playedwhite=1">White</a></li>
-              <li><a href="index.php?playedblack=1">Black</a></li>
-          </ul>
-          <ul>
-              <li><a href="index.php?book=1">Booked</a></li>
-              <li><a href="index.php?white=1">White</a></li>
-              <li><a href="index.php?black=1">Black</a></li>
-          </ul>
-          <ul>
-            <li><a href="index.php">All Played</a></li>
-          </ul>
-          <ul>
-            <li><a href="playgame.php">Play Chess</a></li>
-            <li><a href="bookgame.php">Add Book Game</a></li>
-          </ul>
-      </div> -->
-
+    
       <div class="mainBoard">
         <div id="emptyBoard">
           <div class="listingTitle">
@@ -205,38 +180,7 @@ if(isset($_POST['update'])){
           </div>
         </div>
 
-        <!-- <div class="rightNav">
-        <h1><?=$gamename?></h1>
-        <div class="statuscontainer">
-            <ul>
-            <li>
-                <label>Recently Added:</label>
-                <div class="fontTran"></div>
-            </li>
-            <li>
-                <label>Booked:</label>
-                <div class="fontTran"></div>
-            </li>
-            <li>
-                <label>Played:</label>
-            </li>
-            </ul>
-            
-        </div>
-
-        <div class="moveVariation">
-            <div class="fontTran"></div>
-        </div>
-
-        <div class="clearB"></div>
-        <button id="playchess" class="btn btngreen">Play Chess</button>
-        <div class="buttons">
-            <div class="button">
-            <button id="bookgame" class="btn btngray left">Booked Game</button>
-            <button id="playedgame" class="btn btngray right">Played Game</button>
-            </div>
-        </div>
-      </div> -->
+        
       </div>
     </main>
     </div>

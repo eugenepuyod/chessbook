@@ -180,30 +180,6 @@ if(isset($_GET['gameid'])){
     </div>
     <div class="b-example-divider b-example-vr"></div>
 
-    <!-- <div class="leftNav">
-          <h1>Chess Book</h1>
-          <ul>
-            <li><a href="index.php?play=1">Home</a></li>
-          </ul>
-          <ul>
-              <li><a href="index.php?play=1">Played</a></li>
-              <li><a href="index.php?playedwhite=1">White</a></li>
-              <li><a href="index.php?playedblack=1">Black</a></li>
-          </ul>
-          <ul>
-              <li><a href="index.php?book=1">Booked</a></li>
-              <li><a href="index.php?white=1">White</a></li>
-              <li><a href="index.php?black=1">Black</a></li>
-          </ul>
-          <ul>
-            <li><a href="index.php">All Played</a></li>
-          </ul>
-          <ul>
-            <li><a href="playgame.php">Play Chess</a></li>
-            <li><a href="bookgame.php">Add Book Game</a></li>
-          </ul>
-      </div> -->
-
         <div class="mainBoard">
             <div id="myBoard" class="mt-5"></div>
             <div class="rightNav">

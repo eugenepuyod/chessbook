@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>chessboardjs.com &raquo; Examples</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/chessboard-1.0.0.min.css" />
+  </head>
+
+  <body>
+    <main>
+      <div id="myBoard" style="width: 400px"></div>
+      <div class="buttons" style="margin-top: 10px">
+        <button id="btnstart">Start Position</button>
+        <button id="btnflip">Flip Position</button>
+        <button id="play">Play</button>
+        <button id="pause">Pause</button>
+        <button id="stop">Stop</button>
+      </div>
+    </main>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/chessboard-1.0.0.min.js"></script>
+    <script src="js/chess-0.10.2.min.js"></script>
+
+    <script>
+      var variantion = [
+        ["e2-e4"],
+        ["e7-e5"],
+        ["g1-f3"],
+        ["b8-c6"],
+        ["f1-c4"],
+        ["d7-d6"],
+        ["e1-g1", "h1-f1"],
+        ["g8-e7"],
+        ["f3-g5"],
+        ["f7-f6"],
+        ["c4-f7"],
+        ["e8-d7"],
+        ["d1-g4"],
+        ["f6-f5"],
+        ["e4-f5"],
+        ["h7-h5"],
+        ["f5-f6"],
+        ["h5-g4"],
+        ["f7-e6"],
+        ["d7-e8"],
+        ["f6-f7"],
+      ];
+    </script>
+
+    <script>
+      var board = null;
+      var game = new Chess();
+
+      board = Chessboard("myBoard", "start");
+    </script>
+
+    <script>
+      $("#btnstart").on("click", function () {
+        board.start;
+        window.location.href = "automove.html";
+      });
+
+      $("#btnflip").on("click", board.flip);
+
+      $("#play").on("click", function () {
+        for (let i = 0; i < variantion.length; i++) {
+          setTimeout(function timer() {
+            if (variantion[i][1]) {
+              board.move(variantion[i][0], variantion[i][1]);
+            } else {
+              board.move(variantion[i][0]);
+            }
+          }, i * 1000);
+        }
+      });
+    </script>
+  </body>
+</html>

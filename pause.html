@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button id="pause">Pause</button>
+    <button id="resume">Resume</button>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/supertimeout.js"></script>
+    <script>
+      //   new SuperTimeout(doSomething, 3000);
+      //   function doSomething() {
+      //     console.log("First task complete!");
+      //     new SuperTimeout(doOneMoreThing, 4000);
+      //   }
+      //   function doOneMoreThing() {
+      //     console.log("Second task complete!");
+      //     new SuperTimeout(doTheNextOtherThing, 5000);
+      //   }
+      //   function doTheNextOtherThing() {
+      //     console.log("Third task complete!");
+      //     // You get the idea...
+      //   }
+
+      var pause = false;
+      (async () => {
+        for (let index = 0; index < 1000; index++) {
+          while (pause) {
+            await new Promise((res) => setTimeout(res, 1000));
+            console.log("waiting");
+          }
+          await new Promise((res) => setTimeout(res, 1000));
+          console.log(index);
+        }
+      })();
+
+      jQuery("#pause").on("click", function () {
+        pause = true;
+      });
+      jQuery("#resume").on("click", function () {
+        pause = false;
+      });
+    </script>
+  </body>
+</html>

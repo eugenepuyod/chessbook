@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Chess Game</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/chessboard-1.0.0.min.css" />
+    <style>
+      label {
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <main>
+      <div id="myBoard" style="width: 400px"></div>
+
+      <label>Status:</label>
+      <div id="status"></div>
+      <br />
+      <label>Won:</label>
+      <div id="colorWon"></div>
+
+      <label style="display: none">FEN:</label>
+      <div id="fen" style="display: none"></div>
+
+      <label>Variantion:</label>
+      <div id="pgn"></div>
+
+      <label>Move Id:</label>
+      <div id="moveId"></div>
+
+      <label>Move Source:</label>
+      <div id="moveSource"></div>
+      <br />
+
+      <button id="btnstart">Start Position</button>
+      <button id="btnflip">Flip Position</button>
+    </main>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/chessboard-1.0.0.min.js"></script>
+    <script src="js/chess-0.10.2.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
